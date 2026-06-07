@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ひとり副業ログ / Solo KPI Note</title>
+    <style>
+      :root {
+        --bg: #f7f8f8;
+        --surface: #ffffff;
+        --ink: #111827;
+        --muted: #5f6b7a;
+        --line: #d9dee5;
+        --accent: #0f8b8d;
+        --accent-soft: #e8f5f4;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      }
+      a { color: inherit; }
+      header, main, footer { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        min-height: 78px;
+      }
+      nav { display: flex; gap: 18px; color: var(--muted); font-weight: 700; }
+      .brand { display: flex; align-items: center; gap: 12px; font-weight: 900; }
+      .brand img { width: 44px; height: 44px; border-radius: 10px; }
+      .hero {
+        display: grid;
+        grid-template-columns: minmax(0, 0.95fr) minmax(320px, 1.05fr);
+        gap: 44px;
+        align-items: center;
+        padding: 56px 0 34px;
+      }
+      h1 {
+        margin: 0;
+        max-width: 680px;
+        font-size: clamp(42px, 7vw, 76px);
+        line-height: 1.05;
+        letter-spacing: 0;
+      }
+      .lead {
+        margin: 22px 0 0;
+        max-width: 620px;
+        color: var(--muted);
+        font-size: 20px;
+        line-height: 1.7;
+      }
+      .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 46px;
+        padding: 0 18px;
+        border-radius: 8px;
+        border: 1px solid var(--line);
+        background: var(--surface);
+        font-weight: 900;
+        text-decoration: none;
+      }
+      .button.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+      .screens {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 14px;
+        align-items: end;
+      }
+      .screens img {
+        width: 100%;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        box-shadow: 0 18px 40px rgba(15, 23, 42, 0.12);
+      }
+      .screens img:nth-child(2) { transform: translateY(28px); }
+      section { padding: 54px 0; }
+      h2 { margin: 0 0 18px; font-size: 32px; letter-spacing: 0; }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+      }
+      .card {
+        min-height: 174px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--surface);
+        padding: 22px;
+      }
+      .card strong { display: block; font-size: 20px; margin-bottom: 10px; }
+      .card p, .privacy p, footer { color: var(--muted); line-height: 1.7; }
+      .privacy {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--surface);
+        padding: 28px;
+      }
+      footer {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        padding-top: 28px;
+        padding-bottom: 34px;
+        border-top: 1px solid var(--line);
+      }
+      @media (max-width: 900px) {
+        header, footer { display: grid; gap: 16px; }
+        .hero, .grid { grid-template-columns: 1fr; }
+        .screens { max-width: 520px; }
+      }
+      @media (max-width: 560px) {
+        nav { flex-wrap: wrap; }
+        .screens { grid-template-columns: 1fr; }
+        .screens img:nth-child(2) { transform: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <img src="app-store-assets/icons/AppIcon-1024.png" alt="">
+        <span>ひとり副業ログ</span>
+      </div>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>副業初期の小さな反応を、1日1分で記録。</h1>
+          <p class="lead">投稿、返信、保存、閲覧、売上を手入力で残し、明日の改善アクションを1つだけ決めるローカルファーストのKPIノートです。</p>
+          <div class="actions">
+            <a class="button primary" href="#features">機能を見る</a>
+            <a class="button" href="privacy.html">Privacy Policy</a>
+          </div>
+        </div>
+        <div class="screens" aria-label="App screenshots">
+          <img src="app-store-assets/screenshots/01-today.png" alt="Today screen">
+          <img src="app-store-assets/screenshots/02-log.png" alt="Log screen">
+          <img src="app-store-assets/screenshots/03-templates.png" alt="Templates screen">
+        </div>
+      </section>
+
+      <section id="features">
+        <h2>Features</h2>
+        <div class="grid">
+          <article class="card">
+            <strong>Daily KPI Log</strong>
+            <p>投稿数、返信数、保存数、閲覧数、売上を手入力で記録します。</p>
+          </article>
+          <article class="card">
+            <strong>Next Action</strong>
+            <p>数字に応じて、明日直すことを1つ表示します。</p>
+          </article>
+          <article class="card">
+            <strong>Pro Unlock</strong>
+            <p>買い切りProで、無制限履歴、週次レビュー、追加テンプレート、Markdownエクスポートを利用できます。</p>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <div class="privacy">
+          <h2>Local-first privacy</h2>
+          <p>入力したデータは端末内に保存されます。外部SNSアカウントへのログイン、自動投稿、外部サービスへのデータ送信は行いません。</p>
+          <p>このアプリは売上、収入、フォロワー増加を保証するものではありません。日々の行動と反応を記録し、改善判断をしやすくするためのツールです。</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Copyright © 2026 Solo KPI Note</span>
+      <span><a href="privacy.html">Privacy</a> · <a href="support.html">Support</a></span>
+    </footer>
+  </body>
+</html>

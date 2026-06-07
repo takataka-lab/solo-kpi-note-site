@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Solo KPI Note Accessibility</title>
+    <style>
+      body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #111827; background: #f7f8f8; }
+      main { max-width: 820px; margin: 0 auto; padding: 48px 20px; }
+      h1 { font-size: 34px; margin: 0 0 8px; }
+      h2 { margin-top: 32px; }
+      p, li { line-height: 1.7; color: #334155; }
+      .card { background: #fff; border: 1px solid #d9dee5; border-radius: 8px; padding: 28px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="card">
+        <h1>Solo KPI Note Accessibility</h1>
+        <p>Last updated: 2026-06-07</p>
+        <p>Solo KPI Note is built with native iOS SwiftUI controls such as forms, lists, navigation links, buttons, text fields, and toggles.</p>
+
+        <h2>Supported Features To Verify Before Release</h2>
+        <ul>
+          <li>VoiceOver: primary screens, daily KPI entry, templates, settings, purchase, and restore flows should be navigable with VoiceOver.</li>
+          <li>Voice Control: primary buttons and navigation elements should be reachable through native control names.</li>
+          <li>Larger Text: app content uses dynamic SwiftUI text styles and should be checked at accessibility text sizes before submission.</li>
+          <li>Dark Interface: the app uses system colors and native controls and should be checked in dark mode before submission.</li>
+          <li>Differentiate Without Color Alone: purchase, privacy, and reset states use text and symbols in addition to color.</li>
+          <li>Sufficient Contrast: text and controls should be checked against the final built app screenshots.</li>
+          <li>Reduced Motion: this MVP does not depend on custom animation for core tasks.</li>
+        </ul>
+
+        <h2>Not Applicable In This Version</h2>
+        <ul>
+          <li>Captions: the app does not include video or audio content.</li>
+          <li>Audio Descriptions: the app does not include video content.</li>
+        </ul>
+
+        <h2>Known Verification Gate</h2>
+        <p>Before final App Store submission, verify the built app on iPhone Simulator or device with VoiceOver, larger text, dark mode, purchase, restore purchase, and reset flows.</p>
+
+        <h2>Contact</h2>
+        <p>For support, contact <a href="mailto:takayuu1216@outlook.com">takayuu1216@outlook.com</a>.</p>
+      </div>
+    </main>
+  </body>
+</html>
